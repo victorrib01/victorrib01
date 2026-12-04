@@ -11,7 +11,7 @@
 <!-- PROFILE VIEWS + GITHUB FOLLOWERS -->
 ![Profile Views](https://komarev.com/ghpvc/?username=victorrib01&color=7c3aed&style=flat-square&label=Profile+Views)
 [![GitHub followers](https://img.shields.io/github/followers/victorrib01?label=Followers&style=flat-square&color=7c3aed)](https://github.com/victorrib01?tab=followers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-victorrib00-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/victorrib00)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-victorribeiro--dev-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorribeiro-dev)
 [![Website](https://img.shields.io/badge/Website-victorrib.com.br-7c3aed?style=flat-square&logo=vercel&logoColor=white)](https://victorrib.com.br)
 
 </div>
@@ -112,7 +112,7 @@ const victor = {
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/victorrib00)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorribeiro-dev)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vvictorrib@gmail.com)
 [![Website](https://img.shields.io/badge/victorrib.com.br-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://victorrib.com.br)
 
